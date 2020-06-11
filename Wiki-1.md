@@ -1,6 +1,15 @@
-Welcome to the rep1 wiki!
+# Welcome to the rep1 wiki!
 
 wiki
+
 lana
+Patrick
+Roger
+James
+
+
 red
 yellow
+blue
+black
+green
